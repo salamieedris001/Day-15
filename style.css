@@ -1,0 +1,88 @@
+/*General Styling*/
+*{
+    box-sizing: border-box;
+}
+/*Body Section*/
+Body{
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/*Navigation*/
+.navbar{
+    display: flex;
+    background-color: #222;
+    padding: 15px 30px;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar ul{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    gap: 25px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+}
+/*Horo section*/
+.hero{
+    display: flex;
+    min-height: 60vh;
+    background-color: #e8f0fe;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero h1{
+    font-size: 36px;
+}
+/*Flexbox practice*/
+.practice{
+    padding: 40px 20px;
+    text-align: center;
+}
+.practice-container{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: #eee;
+    justify-content: space-between;
+    align-items: center;
+}
+.box{
+    padding: 30px;
+    color: white;
+    flex: 1;
+}
+.box1{
+    background-color: #e74c3c;
+}
+.box2{
+    background-color: #3498db;
+}
+.box3{
+    background-color: #27ae60;
+}
+.box4{
+    background-color: #9b59b6;
+}
+/*service section*/
+.services{
+    padding: 40px 20px;
+    text-align: center;
+}
+.services-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+/*footer*/
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
